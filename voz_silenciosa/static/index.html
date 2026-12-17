@@ -1,14 +1,15 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Voz silenciosa — painel (dados simulados)</title>
 <style>
-:root{--bg:#0c0c10;--card:#16161d;--linha:#2a2a35;--txt:#ececf1;--mut:#9a9aab;--ama:#FACC15;--ok:#4ade80;--err:#f87171}
+:root{--bg:#0a0a14;--card:#16161d;--linha:#2a2a35;--txt:#ececf1;--mut:#9a9aab;--ama:#6C67BD;--ok:#4ade80;--err:#f87171}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.faixa{position:sticky;top:0;z-index:5;background:var(--ama);color:#0c0c10;font-weight:700;text-align:center;padding:8px 12px;font-size:14px}
+.faixa{position:sticky;top:0;z-index:5;background:var(--ama);color:#0a0a14;font-weight:700;text-align:center;padding:8px 12px;font-size:14px}
 header{padding:18px 20px 6px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline}
 h1{margin:0;font-size:22px}h1 b{color:var(--ama)}
 header p{margin:0;color:var(--mut);font-size:14px}
@@ -22,7 +23,7 @@ canvas{width:100%;display:block;background:#0f0f15;border-radius:8px}
 #sinal{height:300px}
 .botoes{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
 button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
-#dizer{background:var(--ama);color:#0c0c10;font-size:17px}
+#dizer{background:var(--ama);color:#0a0a14;font-size:17px}
 #dizer:disabled{opacity:.6;cursor:wait}
 .sec{background:transparent;color:var(--txt);border:1px solid var(--linha)}
 label{display:flex;gap:8px;align-items:center;color:var(--mut);font-size:14px}
@@ -98,7 +99,7 @@ footer{padding:0 20px 24px;color:var(--mut);font-size:13px}
 </main>
 <footer>Simulação educativa inspirada na notícia do Silent Voice (McGill). Não é o sistema deles. Tudo roda na sua máquina.</footer>
 <script>
-const CORES=["#FACC15","#38bdf8","#f472b6","#4ade80"];
+const CORES=["#6C67BD","#697B93","#f472b6","#4ade80"];
 const $=id=>document.getElementById(id);
 let ultimo=null, inicioAnim=0, frases=[];
 const leg=$("legenda");CORES.forEach((c,i)=>{const s=document.createElement("span");s.style.setProperty("--c",c);s.textContent="canal "+(i+1);leg.appendChild(s)});
@@ -117,14 +118,14 @@ function desenhaCurva(c){
   g.clearRect(0,0,W,H);g.font="11px system-ui";g.fillStyle="#9a9aab";g.strokeStyle="#2a2a35";
   for(let k=0;k<=4;k++){const y=p/2+(H-p*1.5)*(1-k/4);g.beginPath();g.moveTo(p,y);g.lineTo(W-6,y);g.stroke();g.fillText(k*25+"%",0,y+4)}
   const mx=c[c.length-1].ruido,X=r=>p+(W-p-10)*r/mx,Y=a=>p/2+(H-p*1.5)*(1-a);
-  g.strokeStyle="#FACC15";g.lineWidth=2.5;g.beginPath();c.forEach((d,i)=>i?g.lineTo(X(d.ruido),Y(d.acerto)):g.moveTo(X(d.ruido),Y(d.acerto)));g.stroke();
-  g.fillStyle="#FACC15";c.forEach(d=>{g.beginPath();g.arc(X(d.ruido),Y(d.acerto),3,0,7);g.fill()});
+  g.strokeStyle="#6C67BD";g.lineWidth=2.5;g.beginPath();c.forEach((d,i)=>i?g.lineTo(X(d.ruido),Y(d.acerto)):g.moveTo(X(d.ruido),Y(d.acerto)));g.stroke();
+  g.fillStyle="#6C67BD";c.forEach(d=>{g.beginPath();g.arc(X(d.ruido),Y(d.acerto),3,0,7);g.fill()});
   g.fillStyle="#9a9aab";c.forEach(d=>g.fillText(d.ruido,X(d.ruido)-6,H-2));
 }
 function matriz(fr,m){
   const t=$("matriz");let h="<tr><th></th>"+fr.map(f=>`<th title="${f}">${f.slice(0,4)}</th>`).join("")+"</tr>";
   const mx=Math.max(...m.flat());
-  m.forEach((l,i)=>{h+=`<tr><th class="l">${fr[i]}</th>`+l.map((v,j)=>{const a=v/mx;const c=i===j?`rgba(250,204,21,${a})`:`rgba(248,113,113,${a})`;return `<td style="background:${c};color:${a>.5?'#0c0c10':'#ececf1'}">${v||""}</td>`}).join("")+"</tr>"});
+  m.forEach((l,i)=>{h+=`<tr><th class="l">${fr[i]}</th>`+l.map((v,j)=>{const a=v/mx;const c=i===j?`rgba(250,204,21,${a})`:`rgba(248,113,113,${a})`;return `<td style="background:${c};color:${a>.5?'#0a0a14':'#ececf1'}">${v||""}</td>`}).join("")+"</tr>"});
   t.innerHTML=h;
 }
 function ruidoRepouso(n,r){return Array.from({length:n},()=>(Math.random()-.5)*(0.06+r*0.5))}

@@ -1,6 +1,6 @@
 # 🤫 Silent Speech (voz-silenciosa)
 
-[![Silent Speech](guia/assets/banner-en.jpg)](https://inematds.github.io/voz-silenciosa/guia/en/)
+[![Silent Speech](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voz-silenciosa/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ the phrase, and the browser says it out loud. Students, teachers, and anyone cur
 signal to speech. The kit needs only Python 3 and numpy and runs on your computer without internet access or an AI
 model download.
 
-📖 **User guide** https://inematds.github.io/voz-silenciosa/guia/en/ · 🛠️ **Build from scratch** [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
+📖 **User guide** https://linnoff88-dev.github.io/arckhe-voz-silenciosa/guia/en/ · 🛠️ **Build from scratch** [PLAYBOOK.md](PLAYBOOK.md) (in Portuguese)
 
 **Inspiration** came from a news story about *Silent Voice*, a prototype by four McGill University students that
 reads facial muscle activity and mouth movements to speak for people who have lost their voice
@@ -25,7 +25,7 @@ without reproducing or using their system.
 **Prompt to paste into your AI assistant (Claude Code, Codex…):**
 
 ```text
-Clone https://github.com/inematds/voz-silenciosa, install numpy and pytest, run the tests,
+Clone https://github.com/linnoff88-dev/arckhe-voz-silenciosa, install numpy and pytest, run the tests,
 run "python3 -m voz_silenciosa.treinar", and explain the accuracy and noise curve to me.
 Then open the dashboard with "python3 -m voz_silenciosa.painel" and tell me its address.
 ```
@@ -38,7 +38,7 @@ Then open the dashboard with "python3 -m voz_silenciosa.painel" and tell me its 
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download | `git clone https://github.com/inematds/voz-silenciosa && cd voz-silenciosa && pip install -r requirements.txt` | 🧠 |
+| 1 | Download | `git clone https://github.com/linnoff88-dev/arckhe-voz-silenciosa && cd voz-silenciosa && pip install -r requirements.txt` | 🧠 |
 | 2 | Verify | `python3 -m pytest -q` → `10 passed` (generates data, trains the model, measures accuracy, tests the dashboard) | ⚙️ |
 | 3 | Train and measure | `python3 -m voz_silenciosa.treinar` → generates **separate** training and test sets, trains the model, displays accuracy, the noise curve, and the confusion matrix, and saves `saida/modelo.npz` and `saida/relatorio.json` | ⚙️ |
 | 4 | Open the dashboard | `python3 -m voz_silenciosa.painel` → http://127.0.0.1:8731 (live signal, "Say silently" button, browser speech, accuracy display, noise control) | ⚙️ |
@@ -97,8 +97,8 @@ tests/test_kit.py   docs/sensor-real.md   guia/ (GitHub Pages site)   PLAYBOOK.m
 
 ## Where to download
 
-Get the kit by cloning the repository at https://github.com/inematds/voz-silenciosa with `git clone`.
+Get the kit by cloning the repository at https://github.com/linnoff88-dev/arckhe-voz-silenciosa with `git clone`.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). INEMA.CLUB · https://inema.club
+MIT. See [LICENSE](LICENSE). ARCKHÉ AI · https://arckhe

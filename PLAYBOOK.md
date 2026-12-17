@@ -49,7 +49,7 @@ voz-silenciosa/
 ### Passo 1 — Pasta e dependências · 🧠 você
 
 ```bash
-mkdir -p ~/projetos/voz-silenciosa/{voz_silenciosa/static,tests,docs} && cd ~/projetos/voz-silenciosa
+mkdir -p ~/projetos/arckhe-voz-silenciosa/{voz_silenciosa/static,tests,docs} && cd ~/projetos/voz-silenciosa
 printf 'numpy>=1.22\npytest>=7\n' > requirements.txt && pip install -r requirements.txt
 touch conftest.py
 ```

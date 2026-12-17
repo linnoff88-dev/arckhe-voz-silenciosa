@@ -1,6 +1,6 @@
 # 🤫 Voz silenciosa
 
-[![Voz silenciosa](guia/assets/banner-es.jpg)](https://inematds.github.io/voz-silenciosa/guia/es/)
+[![Voz silenciosa](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-voz-silenciosa/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,7 +15,7 @@ adivina la frase y el navegador la pronuncia en voz alta. El kit permite a estud
 entender cómo se pasa de la señal a la voz. Solo requiere Python 3 y numpy. Funciona en tu computadora, sin conexión a
 internet y sin descargar un modelo de IA.
 
-📖 **Guía de uso:** https://inematds.github.io/voz-silenciosa/guia/es/ · 🛠️ **Construir desde cero:** [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
+📖 **Guía de uso:** https://linnoff88-dev.github.io/arckhe-voz-silenciosa/guia/es/ · 🛠️ **Construir desde cero:** [PLAYBOOK.md](PLAYBOOK.md) (en portugués)
 
 **Inspiración:** la noticia del prototipo *Silent Voice*, creado por cuatro estudiantes de la Universidad McGill, que
 detecta la actividad de los músculos faciales y los movimientos de la boca para hablar por quienes han perdido la voz
@@ -25,7 +25,7 @@ utilizar su sistema.
 **Instrucciones para pegar en tu IA (Claude Code, Codex…):**
 
 ```text
-Clona https://github.com/inematds/voz-silenciosa, instala numpy y pytest, ejecuta las pruebas,
+Clona https://github.com/linnoff88-dev/arckhe-voz-silenciosa, instala numpy y pytest, ejecuta las pruebas,
 ejecuta "python3 -m voz_silenciosa.treinar" y explícame la tasa de aciertos y la curva de ruido.
 Después abre el panel con "python3 -m voz_silenciosa.painel" y dime la dirección.
 ```
@@ -38,7 +38,7 @@ Después abre el panel con "python3 -m voz_silenciosa.painel" y dime la direcci�
 
 | # | Paso | Comando / qué sucede | Quién |
 |---|---|---|---|
-| 1 | Descargar | `git clone https://github.com/inematds/voz-silenciosa && cd voz-silenciosa && pip install -r requirements.txt` | 🧠 |
+| 1 | Descargar | `git clone https://github.com/linnoff88-dev/arckhe-voz-silenciosa && cd voz-silenciosa && pip install -r requirements.txt` | 🧠 |
 | 2 | Verificar | `python3 -m pytest -q` → `10 passed` (genera datos, entrena, mide la tasa de aciertos y prueba el panel) | ⚙️ |
 | 3 | Entrenar y medir | `python3 -m voz_silenciosa.treinar` → genera conjuntos **separados** de entrenamiento y prueba, entrena el modelo, muestra la tasa de aciertos, la curva de ruido y la matriz de confusión, y guarda `saida/modelo.npz` y `saida/relatorio.json` | ⚙️ |
 | 4 | Abrir el panel | `python3 -m voz_silenciosa.painel` → http://127.0.0.1:8731 (señal en tiempo real, botón «Decir en silencio», voz del navegador, indicador de aciertos, control de ruido) | ⚙️ |
@@ -96,8 +96,8 @@ tests/test_kit.py   docs/sensor-real.md   guia/ (página de GitHub Pages)   PLAY
 
 ## Dónde descargarlo
 
-El kit se descarga clonando el repositorio https://github.com/inematds/voz-silenciosa con `git clone`.
+El kit se descarga clonando el repositorio https://github.com/linnoff88-dev/arckhe-voz-silenciosa con `git clone`.
 
 ## Licencia
 
-MIT. Consulta [LICENSE](LICENSE). INEMA.CLUB · https://inema.club
+MIT. Consulta [LICENSE](LICENSE). ARCKHÉ AI · https://arckhe
